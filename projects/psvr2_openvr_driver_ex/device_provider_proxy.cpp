@@ -19,6 +19,7 @@
 #include "trigger_effect_manager.h"
 #include "util.h"
 #include "utils/driver_settings.h"
+#include "utils/diag.h"
 
 #include <windows.h>
 #include "sense_controller.h"
@@ -111,6 +112,9 @@ void DeviceProviderProxy::InitOnce() {
   if (isRunningOnWine) {
     Util::DriverLog("PlayStation VR2 Toolkit has detected itself running on Wine, compatibility patches will be applied.");
   }
+
+  // Read all Toolkit switches once (and log them) before any hook that uses them is installed.
+  LoadToolkitConfig();
 
   InitPatches();
   InitSystems();

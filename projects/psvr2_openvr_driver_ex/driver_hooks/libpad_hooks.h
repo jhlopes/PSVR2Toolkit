@@ -33,6 +33,9 @@ static_assert(sizeof(LibpadLedSync) == 0x30, "Size of LibpadLedSync is not 0x30 
 class LibpadHooks {
 public:
   static void InstallHooks();
+
+  // True while a latency calibration owns this side's LEDs.
+  static bool IsCalibrating(bool isLeft);
 };
 
 } // namespace psvr2_toolkit

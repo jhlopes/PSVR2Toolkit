@@ -13,6 +13,8 @@ add_library(psvr2_openvr_driver_ex SHARED
   driver_hooks/relocalizer_thread_hooks.h
   driver_hooks/relocalizer_thread_hooks.cpp
   driver_hooks/sense_device_hooks.cpp
+  driver_hooks/tracker_research.h
+  driver_hooks/tracker_research.cpp
   driver_hooks/usb_thread_hooks.h
   driver_hooks/usb_thread_hooks.cpp
   driver_hooks/vr_dialog_manager_hooks.h

@@ -11,6 +11,16 @@
 #define STEAMVR_SETTINGS_USE_ENHANCED_HAPTICS "useEnhancedHaptics"
 #define STEAMVR_SETTINGS_DISABLE_HIDDEN_AREA_MESH "disableHiddenAreaMesh"
 
+// Local reliability build switches (see utils/diag.h).
+#define STEAMVR_SETTINGS_DIAGNOSTICS_LEVEL "diagnosticsLevel"
+#define STEAMVR_SETTINGS_USE_SONY_LED_PERIODS "useSonyLedPeriods"
+#define STEAMVR_SETTINGS_BT_WRITE_POLICY "btWritePolicy"
+#define STEAMVR_SETTINGS_CLOCK_ESTIMATOR "clockEstimator"
+#define STEAMVR_SETTINGS_LATENCY_CALIBRATION "latencyCalibration"
+#define STEAMVR_SETTINGS_FAST_RESEARCH_MS "fastResearchMs"
+#define STEAMVR_SETTINGS_ADAPTIVE_SYNC_MODE "adaptiveSyncMode"
+#define STEAMVR_SETTINGS_LED_WINDOW_MODE "ledWindowMode"
+
 #define SETTING_DISABLE_CHAPERONE_DEFAULT_VALUE false
 #define SETTING_DISABLE_SENSE_DEFAULT_VALUE false
 #define SETTING_DISABLE_GAZE_DEFAULT_VALUE false
